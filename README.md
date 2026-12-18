@@ -1,0 +1,1 @@
+Personal repository documenting my academic journey in UBB-Computer Science, including lecture notes, seminar materials, laboratory work, assignments, programming projects, and exam preparation resources, organized by academic year and semester.
